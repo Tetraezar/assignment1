@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 1</title>
+  <script></script>  
+    <script src="javascript.js"></script> 
+</head>
+<body>
+    <h1>This is the first Assignment</h1>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <script>
+        //No 1
+        const name = "Tetra ezar putrantoro";
+        let age = 16;
+        let isStudent = true;
+
+        //No 2
+        let a = 4;
+        let b = 2;
+        let penjumlahan = a + b;
+        let pengurangan = a - b;
+        let perkalian = a * b;
+        let pembagian = a / b;
+        
+        //No 3
+        let Nilai = 80
+        if (Nilai >= 75) {
+            CekNilai = "Lulus";
+        } else {
+            CekNilai = "Tidak Lulus";
+        }
+
+        //NO 4
+         for (let index = 1; index <= 10; index++) {
+            document.getElementById("demo4").innerHTML = index;
+        };
+
+        //output to HTML tag
+        document.getElementById("demo1").innerHTML = "No 1 " + "Namaku " + name + " Umurku " + age + " Apakah aku murid SMK Telkom " + isStudent;
+        document.getElementById("demo2").innerHTML = "No 2" + " Hasil Penjumlahan = " + penjumlahan + " Hasil Pengurangan = " + pengurangan + 
+        " Hasil Perkalian = " + perkalian + " Hasil Pembagian = " + pembagian;
+        document.getElementById("demo3").innerHTML = "No 3 " + " Apakah saya lulus? " + CekNilai;
+        document.getElementById("demo4").innerHTML = "No 4 " + index;
+       
+    </script> 
+</body>
+</html>
